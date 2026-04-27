@@ -6,7 +6,7 @@ python-dotenv
 duckduckgo-search
 fpdf2
 easyocr
-opencv-python
+opencv-python-headless
 gTTS
 numpy
 pandas
