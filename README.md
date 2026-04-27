@@ -1,80 +1,80 @@
-# 💊 PharmaSense Pro: Intelligent Healthcare Assistant
-> Advanced Vision AI & Clinical Reasoning Platform
+# 💊 PharmaSense Pro: Akıllı Sağlık ve İlaç Asistanı
+> İleri Düzey Vision AI ve Klinik Muhakeme Platformu
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pharma-analysis-130.streamlit.app/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-
-PharmaSense Pro is a state-of-the-art medical assistant that leverages **Google Gemini 1.5 Flash** for high-precision computer vision and **Llama 3.3 (via Groq)** for advanced clinical reasoning. Designed for both patients and healthcare professionals, it simplifies drug identification and interaction analysis.
+[English](#-pharmasense-pro-intelligent-healthcare-assistant) | [Türkçe](#-pharmasense-pro-akıllı-sağlık-ve-ilaç-asistanı)
 
 ---
 
-## 🏗️ Project Architecture
+## 🇹🇷 Türkçe Tanıtım
+
+PharmaSense Pro, **Google Gemini 1.5 Flash** ile yüksek hassasiyetli bilgisayarlı görü ve **Llama 3.3 (Groq)** ile gelişmiş klinik muhakeme yeteneklerini birleştiren son teknoloji bir tıbbi asistandır. Hem hastalar hem de sağlık profesyonelleri için ilaç tanıma ve etkileşim analizini basitleştirmek üzere tasarlanmıştır.
+
+### 🏗️ Proje Mimarisi
 
 ```text
 C:.
 ├── backend/
-│   ├── ai_engine.py      # Vision AI & clinical reasoning logic
-│   ├── report_gen.py     # Professional PDF generation
-│   └── web_tools.py      # Real-time web search & pharmacy locator
+│   ├── ai_engine.py      # Vision AI ve klinik mantık
+│   ├── report_gen.py     # Profesyonel PDF raporlama
+│   └── web_tools.py      # Gerçek zamanlı web arama ve eczane bulucu
 ├── frontend/
-│   └── styles.css        # Premium Glassmorphism UI styles
-├── .env                  # Environment variables (Secrets)
-├── .gitignore            # Deployment exclusion list
-├── requirements.txt      # Dependency manifest
-├── README.md             # Documentation
-└── streamlit_app.py      # Main application entry point
+│   └── styles.css        # Premium Glassmorphism UI stilleri
+├── .env                  # Çevresel değişkenler (Gizli)
+├── .gitignore            # Git dışı bırakma listesi
+├── requirements.txt      # Bağımlılıklar
+├── README.md             # Dökümantasyon
+└── streamlit_app.py      # Uygulama giriş noktası
 ```
 
----
+### 🌟 Temel Yetenekler
 
-## 🌟 Key Capabilities
+1. **👁️ PharmaVision AI:** İlaç kutularını veya prospektüsleri analiz ederek etken maddeleri, dozajları ve üretici bilgilerini insan düzeyinde doğrulukla tespit eder.
+2. **🛡️ Risk Radarı:** Birden fazla ilacın bir arada kullanımındaki olası yan etki ve etkileşim risklerini analiz eder, güvenlik uyarıları sağlar.
+3. **🩺 Akıllı Semptom Analizi:** Şefkatli bir yapay zeka rehberliğinde belirtileri değerlendirir, beslenme önerileri sunar ve ilgili uzman doktora yönlendirir.
+4. **🏥 Gerçek Zamanlı Eczane Ekosistemi:** DuckDuckGo üzerinden canlı verilerle nöbetçi eczaneleri bulur ve stok durumlarını kontrol eder.
 
-### 1. 👁️ PharmaVision AI
-Using multimodal LLMs, the system analyzes medication packaging or prospectuses to identify active ingredients, dosages, and manufacturers with human-level accuracy.
+### 🚀 Hızlı Başlangıç
 
-### 2. 🛡️ Risk Radar (Interactions)
-A pharmacological reasoning engine that detects potential contraindications between multiple medications, providing safety alerts and dosage warnings.
-
-### 3. 🩺 Intelligent Symptom Analysis
-An empathetic, AI-driven symptom checker that provides supportive guidance, nutritional advice, and directs users to the correct medical specialists.
-
-### 4. 🏥 Real-time Pharmacy Ecosystem
-Integrated DuckDuckGo search engine to find "on-duty" (nöbetçi) pharmacies and check drug availability in specific districts.
-
----
-
-## 🚀 Quick Start
-
-### Prerequisites
-- Python 3.10+
-- API Keys for **Groq** and **Google AI Studio**
-
-### Installation
-1. **Clone & Enter:**
+1. **Depoyu Klonlayın:**
    ```bash
    git clone https://github.com/zeynep-ebrar-pala/pharma-analysis-130.git
    cd pharma-analysis-130
    ```
-2. **Install Dependencies:**
+2. **Bağımlılıkları Yükleyin:**
    ```bash
    pip install -r requirements.txt
    ```
-3. **Configure Environment:**
-   Create a `.env` file:
+3. **API Anahtarlarını Ayarlayın:**
+   `.env` dosyası oluşturup anahtarlarınızı ekleyin:
    ```env
-   GROQ_API_KEY=your_key_here
-   GEMINI_API_KEY=your_key_here
+   GROQ_API_KEY=anahtariniz
+   GEMINI_API_KEY=anahtariniz
    ```
-4. **Run Application:**
+4. **Çalıştırın:**
    ```bash
    streamlit run streamlit_app.py
    ```
 
 ---
 
-## ⚠️ Medical Disclaimer
-This application is an AI-assisted information tool and **not** a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.
+## ⚠️ Tıbbi Uyarı
+Bu uygulama yapay zeka destekli bir bilgilendirme aracıdır; profesyonel tıbbi tavsiye, teşhis veya tedavi yerine **geçmez**. Tıbbi durumlarınızla ilgili her türlü sorunuz için mutlaka doktorunuza danışın.
+
+---
+
+# 💊 PharmaSense Pro: Intelligent Healthcare Assistant
+> Advanced Vision AI & Clinical Reasoning Platform
+
+PharmaSense Pro is a state-of-the-art medical assistant that leverages **Google Gemini 1.5 Flash** for high-precision computer vision and **Llama 3.3 (via Groq)** for advanced clinical reasoning.
+
+## 🏗️ Project Architecture
+(Refer to the Turkish section for the tree structure)
+
+## 🌟 Key Capabilities
+1. **👁️ PharmaVision AI:** Identifies active ingredients and dosages from packaging with high accuracy.
+2. **🛡️ Risk Radar:** Analyzes potential drug-drug interactions and safety alerts.
+3. **🩺 Intelligent Symptom Analysis:** AI-driven symptom checker with supportive guidance.
+4. **🏥 Real-time Pharmacy Ecosystem:** Locates on-duty pharmacies and checks stock levels via live search.
 
 ---
 **Developed by:** [Zeynep Ebrar PALA](https://github.com/zeynep-ebrar-pala)
