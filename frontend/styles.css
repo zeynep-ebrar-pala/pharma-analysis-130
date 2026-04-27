@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+:root {
+    --primary-green: #10b981;
+    --secondary-green: #059669;
+    --bg-light: #f8fafc;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --sidebar-bg: #064e3b;
+    --glass-white: rgba(255, 255, 255, 0.98);
+}
+
+[data-testid="stHeader"], [data-testid="stDecoration"], [data-testid="stToolbar"] {
+    display: none !important;
+}
+
+html, body, [data-testid="stAppViewContainer"] {
+    background-color: #fcfdfd !important;
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.05) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(5, 150, 105, 0.05) 0px, transparent 50%);
+    color: #1e293b;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar-bg) !important;
+    color: white !important;
+    border-right: 1px solid rgba(0,0,0,0.1);
+}
+
+[data-testid="stSidebar"] .stMarkdown p, [data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2 {
+    color: white !important;
+}
+
+/* Sidebar Navigation Items */
+[data-testid="stSidebar"] .stRadio label {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    padding: 10px 15px !important;
+    margin-bottom: 6px !important;
+    color: #ffffff !important;
+    transition: all 0.2s ease !important;
+    font-weight: 500 !important;
+}
+
+[data-testid="stSidebar"] .stRadio label:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+    transform: translateX(3px);
+}
+
+[data-testid="stSidebar"] .stRadio div[role="radiogroup"] > label[data-baseweb="radio"] div {
+    color: white !important;
+}
+
+[data-testid="stSidebar"] .stRadio label p {
+    color: white !important;
+    font-size: 0.95rem !important;
+}
+
+[data-testid="stSidebar"] .stSelectbox label p {
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+
+/* Ana Konteynır */
+.main-container {
+    background: var(--glass-white);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 28px;
+    padding: 2rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 1.5rem;
+    animation: slideUp 0.6s ease-out;
+}
+
+/* Hero Section */
+.hero-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 3.8rem;
+    font-weight: 800;
+    color: var(--sidebar-bg);
+    margin-bottom: 0.5rem;
+    text-align: center;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-top: -1rem;
+}
+
+/* Dosya Yükleyici */
+[data-testid="stFileUploader"] section {
+    background-color: #ffffff !important;
+    border: 2px dashed #cbd5e1 !important;
+    border-radius: 20px !important;
+    padding: 2.5rem !important;
+    transition: border-color 0.3s ease !important;
+}
+
+[data-testid="stFileUploader"] section:hover {
+    border-color: var(--primary-green) !important;
+}
+
+[data-testid="stFileUploader"] section p, [data-testid="stFileUploader"] section small {
+    color: var(--text-dark) !important;
+    font-weight: 700 !important;
+}
+
+/* Butonlar */
+.stButton > button {
+    background: linear-gradient(135deg, var(--primary-green), var(--secondary-green)) !important;
+    color: white !important;
+    border-radius: 14px !important;
+    padding: 0.8rem 2rem !important;
+    font-weight: 700 !important;
+    transition: all 0.3s ease !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2) !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(16, 185, 129, 0.3) !important;
+}
+
+/* Info Cards */
+.info-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    margin-top: 1.5rem;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.label-emerald {
+    color: var(--secondary-green);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Table Styling */
+.stTable {
+    background: white !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+.report-box {
+    text-align: left;
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    margin-top: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    color: var(--text-dark);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.report-box b, .report-box strong {
+    color: var(--secondary-green);
+    font-weight: 800;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-glow {
+    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(16, 185, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+/* Custom Info Box */
+.info-box-premium {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(5, 150, 105, 0.05));
+    border-radius: 20px;
+    padding: 1.5rem;
+    border: 1px solid rgba(16, 185, 129, 0.15);
+    margin-top: 1rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.02);
+}
+
+/* Action Buttons */
+.camera-btn-container button {
+    background: linear-gradient(135deg, #0f172a, #1e293b) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    padding: 1.5rem !important;
+    font-size: 1.1rem !important;
+    border-radius: 24px !important;
+    box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.2) !important;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.camera-btn-container button:hover {
+    transform: scale(1.02) translateY(-3px) !important;
+    background: linear-gradient(135deg, #1e293b, #334155) !important;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Tab Styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+    background-color: #f1f5f9;
+    padding: 6px;
+    border-radius: 16px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 12px !important;
+    padding: 8px 20px !important;
+    transition: all 0.2s ease !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: white !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    color: var(--primary-green) !important;
+}

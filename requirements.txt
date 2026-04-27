@@ -1,0 +1,12 @@
+streamlit
+google-generativeai
+groq
+pillow
+python-dotenv
+duckduckgo-search
+fpdf2
+easyocr
+opencv-python
+gTTS
+numpy
+pandas
