@@ -57,24 +57,46 @@ C:.
 
 ---
 
-## ⚠️ Tıbbi Uyarı
-Bu uygulama yapay zeka destekli bir bilgilendirme aracıdır; profesyonel tıbbi tavsiye, teşhis veya tedavi yerine **geçmez**. Tıbbi durumlarınızla ilgili her türlü sorunuz için mutlaka doktorunuza danışın.
+## 🇺🇸 English Documentation
+
+## 💊 PharmaSense Pro: Intelligent Healthcare Assistant
+> Advanced Vision AI & Clinical Reasoning Platform
+
+PharmaSense Pro is a state-of-the-art medical assistant that leverages **Google Gemini 1.5 Flash** for high-precision computer vision and **Llama 3.3 (via Groq)** for advanced clinical reasoning. Designed for both patients and healthcare professionals, it simplifies drug identification and interaction analysis.
+
+### 🏗️ Project Architecture
+(Same structure as above)
+
+### 🌟 Key Capabilities
+
+1. **👁️ PharmaVision AI:** Multimodal analysis of medication packaging to extract brand names, active ingredients, and dosages with expert-level precision.
+2. **🛡️ Risk Radar:** Advanced pharmacological reasoning to identify potential interactions and safety risks when using multiple medications.
+3. **🩺 Intelligent Symptom Analysis:** Empathetic AI-driven guidance for symptom evaluation, including dietary advice and specialist referrals.
+4. **🏥 Real-time Pharmacy Ecosystem:** Dynamic search for on-duty pharmacies and local drug availability using DuckDuckGo Search API.
+
+### 🚀 Quick Start
+
+1. **Clone & Setup:**
+   ```bash
+   git clone https://github.com/zeynep-ebrar-pala/pharma-analysis-130.git
+   cd pharma-analysis-130
+   pip install -r requirements.txt
+   ```
+2. **Configure Secrets:**
+   Create a `.env` file with your API keys:
+   ```env
+   GROQ_API_KEY=your_key
+   GEMINI_API_KEY=your_key
+   ```
+3. **Launch:**
+   ```bash
+   streamlit run streamlit_app.py
+   ```
 
 ---
 
-# 💊 PharmaSense Pro: Intelligent Healthcare Assistant
-> Advanced Vision AI & Clinical Reasoning Platform
-
-PharmaSense Pro is a state-of-the-art medical assistant that leverages **Google Gemini 1.5 Flash** for high-precision computer vision and **Llama 3.3 (via Groq)** for advanced clinical reasoning.
-
-## 🏗️ Project Architecture
-(Refer to the Turkish section for the tree structure)
-
-## 🌟 Key Capabilities
-1. **👁️ PharmaVision AI:** Identifies active ingredients and dosages from packaging with high accuracy.
-2. **🛡️ Risk Radar:** Analyzes potential drug-drug interactions and safety alerts.
-3. **🩺 Intelligent Symptom Analysis:** AI-driven symptom checker with supportive guidance.
-4. **🏥 Real-time Pharmacy Ecosystem:** Locates on-duty pharmacies and checks stock levels via live search.
+## ⚠️ Medical Disclaimer / Tıbbi Uyarı
+Bu uygulama bilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez. / This app is for informational purposes only and is not a substitute for professional medical advice.
 
 ---
 **Developed by:** [Zeynep Ebrar PALA](https://github.com/zeynep-ebrar-pala)
